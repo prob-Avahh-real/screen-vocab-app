@@ -17,13 +17,13 @@
     "mobile:ios": "npm run sync:ios && npm run open:ios"
   },
   "dependencies": {
-    "@capacitor/android": "^6.2.0",
+    "@capacitor/android": "^6.2.2",
     "@capacitor/core": "^6.2.0",
-    "@capacitor/ios": "^6.2.0",
+    "@capacitor/ios": "^6.2.2",
     "@capacitor/status-bar": "^6.0.2"
   },
   "devDependencies": {
-    "@capacitor/cli": "^6.2.0",
-    "esbuild": "^0.24.0"
+    "@capacitor/cli": "^9.1.1",
+    "esbuild": "^0.28.1"
   }
 }
